@@ -1,0 +1,32 @@
+node_modules/
+.expo/
+dist/
+ios/
+package-lock.json
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+*.bundle
+*.bundle.js
+web-build/
+
+# Android build artifacts
+android/app/build/
+android/.gradle/
+android/build/
+
+# Signing key (CRITICAL - never commit this!)
+*.keystore
+*.jks
+
+# Local gradle config
+android/local.properties
+android/keystore.properties
+
+# IDE files
+android/.idea/
+android/*.iml
